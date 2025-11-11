@@ -27,7 +27,7 @@ class LeituraViewSet(viewsets.ModelViewSet):
 
         agora = timezone.now() #verificando o horário atual com configuração correta do fuso horário
 
-class AlertViewSet(viewsets.ModelViewSet):
+class AlertaViewSet(viewsets.ModelViewSet):
     queryset = Alerta.objects.all()
     serializer_class = AlertaSerializer
     
